@@ -1,0 +1,53 @@
+
+.contact-socials {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 22px;
+}
+
+.contact-socials a {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 15px;
+  color: #94A3B8;
+  background: rgba(148, 163, 184, 0.06);
+  border: 1px solid #243247;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.contact-socials a:hover {
+  color: #22D3EE;
+  border-color: #22D3EE;
+  background: rgba(34, 211, 238, 0.08);
+  transform: translateY(-4px);
+}
+
+.contact-socials svg {
+  width: 19px;
+  height: 19px;
+}
+
+.contact-email-note {
+  display: block;
+  margin-top: 12px;
+  color: #64748B;
+  font-size: 11px;
+}
+
+@media (max-width: 480px) {
+  .contact-socials {
+    gap: 10px;
+  }
+
+  .contact-socials a {
+    padding: 10px 12px;
+    font-size: 12px;
+  }
+}
